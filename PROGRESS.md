@@ -525,6 +525,35 @@
 - [x] Duplicate rule (documented): equal values go to the LEFT subtree
 - [x] Inorder traversal verifies sorted order
 
+## Day 25 — 2026-11-24: Python Exception Handling + DSA BST Deletion
+
+| Exercise | Status | Details |
+|----------|--------|---------|
+| Python: Exception Handling (Comprehensive) | Files created, tests verified | `01-python-fundamentals/day25-exception-handling.py`: covers all 10 exception topics (what exceptions are, syntax vs runtime, try/except/else/finally, multiple exception types, raise, common exceptions: ValueError/TypeError/ZeroDivisionError/IndexError/KeyError/FileNotFoundError, custom exceptions). Practical app: Customer Account Manager demonstrating KeyError, ValueError, custom InsufficientFundsError, ZeroDivisionError, IndexError, FileNotFoundError, finally block. Verified: `test_day25_exception_handling.py` passes (16 tests). |
+| DSA: Binary Search Trees — Deletion | Files created, tests verified | `02-data-structures-algorithms/trees/day25-bst-deletion.py`: reuses BSTNode/insert/search/inorder_traversal from Day 24 (imported by file path). Adds `delete_node()` (3 cases: leaf, one child, two children) and `find_minimum()` helper. Preserves Day 24 duplicate rule (duplicates go left). Maintains BST ordering property after deletion. Verified: `test_day25_bst_deletion.py` passes (16 tests). |
+
+### Concepts Learned — Python Day 25
+- [x] Exceptions are runtime errors that disrupt normal program flow
+- [x] Syntax errors are found before running; runtime exceptions occur during execution
+- [x] Exception handling prevents crashes and enables graceful error recovery
+- [x] `try`/`except` blocks catch and handle specific exceptions
+- [x] Multiple `except` blocks handle different exception types
+- [x] `else` block runs only when no exception occurs
+- [x] `finally` block always runs, useful for cleanup
+- [x] `raise` keyword deliberately raises exceptions for input validation
+- [x] Common exceptions: ValueError, TypeError, ZeroDivisionError, IndexError, KeyError, FileNotFoundError
+- [x] Custom exceptions created by inheriting from `Exception`
+
+### Concepts Learned — DSA Day 25
+- [x] Deletion is harder than insertion because removing a node can leave a "hole"
+- [x] Case 1: Leaf node — simply remove it (return None to parent)
+- [x] Case 2: One child — bypass the node, connect parent directly to child
+- [x] Case 3: Two children — find inorder successor (min of right subtree), copy its value, delete the successor
+- [x] Inorder successor: smallest value in the right subtree (leftmost node)
+- [x] `find_minimum()` helper traverses left children to find the minimum
+- [x] BST ordering property preserved: left subtree <= node.value < right subtree
+- [x] Deletion time complexity: O(h) where h is tree height; O(log n) balanced, O(n) skewed
+
 - AI Journey Day 2 model evaluation: Script exists; execution blocked by missing scikit-learn in this environment. **Personal review pending.**
 
 ## Upcoming / Planned
@@ -538,8 +567,8 @@
 
 | Folder | Status |
 |--------|--------|
-| `01-python-fundamentals` | In Progress (Day 24 created; learner practice pending) |
-| `02-data-structures-algorithms` | In Progress (Day 24 created; learner practice pending) |
+| `01-python-fundamentals` | In Progress (Day 25 created; learner practice pending) |
+| `02-data-structures-algorithms` | In Progress (Day 25 created; learner practice pending) |
 | `03-machine-learning` | In Progress |
 | `04-deep-learning` | Not Started |
 | `05-generative-ai` | Not Started |

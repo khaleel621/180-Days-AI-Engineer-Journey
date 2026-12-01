@@ -199,6 +199,8 @@ Verified: all 11 tests in `stacks/test_day15_next_greater_element.py` pass.
 | Binary Trees tests (Day 23) | `trees/test_day23_binary_tree_traversals.py` | Tests for inorder, preorder and postorder traversals, empty tree, single-node tree, larger tree, height and depth | Passes |
 | Binary Search Trees: Search and Insertion (Day 24) | `trees/day24-binary-search-tree.py` | BST node, ordering property, `insert()`, `search()`, inorder traversal, recursion, time complexity O(h), duplicate rule (left subtree), edge cases (empty tree, single node, missing value, duplicates) | Files created; tests pass |
 | Binary Search Trees tests (Day 24) | `trees/test_day24_binary_search_tree.py` | Tests for insert multiple values, search existing/missing, empty BST, duplicates, inorder sorted order | Passes |
+| Binary Search Trees: Deletion (Day 25) | `trees/day25-bst-deletion.py` | `delete_node()` with three cases (leaf, one child, two children), `find_minimum()` helper, inorder successor, BST ordering property preserved, deletion time complexity O(h). Reuses BST infrastructure from Day 24. | Files created; tests pass |
+| Binary Search Trees: Deletion tests (Day 25) | `trees/test_day25_bst_deletion.py` | Tests for leaf, one child, two children, root, nonexistent value, empty tree, only node, inorder after deletion, BST validity | Passes |
 
 ## Files Not Present
 
@@ -256,6 +258,8 @@ python 02-data-structures-algorithms/trees/day23-binary-tree-traversals.py
 python 02-data-structures-algorithms/trees/test_day23_binary_tree_traversals.py
 python 02-data-structures-algorithms/trees/day24-binary-search-tree.py
 python 02-data-structures-algorithms/trees/test_day24_binary_search_tree.py
+python 02-data-structures-algorithms/trees/day25-bst-deletion.py
+python 02-data-structures-algorithms/trees/test_day25_bst_deletion.py
 ```
 
 `day_02-even-odd.py` reads input from the keyboard; run it in an interactive terminal.

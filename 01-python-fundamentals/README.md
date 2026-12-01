@@ -26,6 +26,7 @@ Algorithm-focused problems (for example Two Sum, array counting) belong in `../0
 | Day 22: Magic Methods (Dunder Methods) | `day22-magic-methods.py` | Magic methods: `__init__`, `__str__`, `__repr__`, `__len__`, `__eq__`; input validation; explains why `__add__` is not appropriate for a `Book` (`book1 + book2` has no clear meaning). |
 | Day 23: OOP Composition | `day23-composition.py` | Composition ("has-a"): one class holds an object of another class as an attribute (Engine, Book, Address, Lamp/Fan); why to use it; inheritance vs composition; swapping parts at runtime; beginner-friendly comments, exercises and a `main()` demo. |
 | Day 24: Modules and Packages | `day24-modules-and-packages.py` (plus package `day24_shop/`) | Modules and packages: what a module/package is, `import`, `from ... import`, `... as`, `__init__.py`, module vs package, organizing a small project. `day24_shop/` package with `products.py`, `billing.py`, `receipt.py`; `billing.py` imports from `products.py`. Beginner-friendly comments, real-world shop example, expected outputs, exercises and common mistakes. |
+| Day 25: Exception Handling | `day25-exception-handling.py` | Exception handling: what exceptions are, syntax errors vs runtime exceptions, try/except/else/finally, multiple exception types, `raise`, common exceptions (ValueError, TypeError, ZeroDivisionError, IndexError, KeyError, FileNotFoundError), custom exceptions. Practical app: Customer Account Manager with KeyError, ValueError, custom InsufficientFundsError, ZeroDivisionError, IndexError, FileNotFoundError, finally block. |
 
 ## How to Run Each Exercise
 
@@ -39,6 +40,8 @@ python 01-python-fundamentals/day06-dictionaries.py
 python 01-python-fundamentals/day09-list-comprehensions.py
 python 01-python-fundamentals/day10-tuples-and-sets.py
 python 01-python-fundamentals/day11-dictionaries-frequency.py
+python 01-python-fundamentals/day24-modules-and-packages.py
+python 01-python-fundamentals/day25-exception-handling.py
 ```
 
 `03-multiplication-table.py` prompts for an integer and prints its multiplication table from 1 to 10.
@@ -68,6 +71,7 @@ Tests live beside the exercises they cover and run directly with Python:
 | `test_day21_class_and_static_methods.py` | `Student` class: instance/class/static methods, class variable, pass/fail static method | `python 01-python-fundamentals/test_day21_class_and_static_methods.py` | Passes |
 | `test_day22_magic_methods.py` | `Book` class: `__init__`, `__str__`, `__repr__`, `__len__`, `__eq__`; `__add__` explained as not appropriate for books; invalid-input handling | `python 01-python-fundamentals/test_day22_magic_methods.py` | Passes |
 | `test_day24_modules_and_packages.py` | `day24_shop` package: import styles, package structure, `calculate_total`, `apply_discount`, `format_receipt`, `get_product`, `list_products` | `python 01-python-fundamentals/test_day24_modules_and_packages.py` | Passes |
+| `test_day25_exception_handling.py` | `get_balance()`, `withdraw()`, `calculate_interest_rate()`, `get_account_by_index()`, `read_customer_file()`, `process_withdrawal()`, `safe_convert()`, `InsufficientFundsError` | `python 01-python-fundamentals/test_day25_exception_handling.py` | Passes |
 
 ## Python Syntax Practice vs DSA Practice
 
@@ -101,3 +105,4 @@ These exercises are planned for future practice but have not been started yet.
 - Magic Methods (Dunder Methods) — implemented in Day 22 (`day22-magic-methods.py`); tests pass. Learner practice is pending, so the day is not marked complete yet.
 - OOP Composition — implemented in Day 23 (`day23-composition.py`); tests pass. Learner practice is pending, so the day is not marked complete yet.
 - Modules and Packages — implemented in Day 24 (`day24-modules-and-packages.py` with package `day24_shop/`); tests pass (17 tests). Learner practice is pending, so the day is not marked complete yet.
+- Exception Handling — implemented in Day 25 (`day25-exception-handling.py`); tests pass (16 tests). Learner practice is pending, so the day is not marked complete yet.
