@@ -525,6 +525,38 @@
 - [x] Duplicate rule (documented): equal values go to the LEFT subtree
 - [x] Inorder traversal verifies sorted order
 
+## Day 26 — 2026-12-02: Python File Handling + DSA Validate Binary Search Tree
+
+| Exercise | Status | Details |
+|----------|--------|---------|
+| Python: File Handling | Files created, tests verified | `01-python-fundamentals/day26-file-handling.py`: covers all 12 file handling topics (what/why, open(), modes r/w/a/x, read/readline/readlines, write, append, with statement, file paths, exceptions, text files, CSV module). Practical app: Student Records Manager with create, read, append, missing-file handling, CSV read/write. Verified: `test_day26_file_handling.py` passes (10 tests). |
+| DSA: Validate Binary Search Tree | Files created, tests verified | `02-data-structures-algorithms/trees/day26-validate-binary-search-tree.py`: `TreeNode` class, `is_valid_bst()` with min/max boundary recursion, `_is_valid_bst_helper()` with `max_inclusive` flag for duplicate support. Examples: valid BST, invalid deep descendant, empty tree, single node, multi-level, duplicates on left/right. Verified: `test_day26_validate_bst.py` passes (14 tests). |
+
+### Concepts Learned — Python Day 26
+- [ ] File handling: persistent storage on disk
+- [ ] `open()` with file path and mode arguments
+- [ ] File modes: `"r"` (read), `"w"` (write), `"a"` (append), `"x"` (create)
+- [ ] Reading: `read()`, `readline()`, `readlines()`
+- [ ] Writing: `write()` (no automatic newline)
+- [ ] Appending: `"a"` mode preserves existing content
+- [ ] `with` statement: automatic file closure
+- [ ] File paths: relative vs absolute
+- [ ] File exceptions: `FileNotFoundError`, `PermissionError`, `IOError`
+- [ ] Text files: read as strings by default
+- [ ] CSV module: `csv.writer()`, `csv.reader()`, `newline=""`
+- [ ] Student Records Manager: create, read, append, missing-file handling, CSV read/write
+
+### Concepts Learned — DSA Day 26
+- [ ] Valid BST: every node satisfies ordering property relative to ALL ancestors
+- [ ] BST ordering property: left subtree <= node.value < right subtree values
+- [ ] Documented duplicate rule: equal values go to LEFT subtree
+- [ ] Why immediate-children check is insufficient: deep descendants can violate ancestor boundaries
+- [ ] Min/max boundaries: track allowed value range during recursion
+- [ ] `is_valid_bst()`: entry point with (-inf, inf) boundaries
+- [ ] `_is_valid_bst_helper()`: recursive helper with `max_inclusive` flag for duplicates
+- [ ] Value ranges change: left recursion sets max=node.value (inclusive); right recursion sets min=node.value (exclusive)
+- [ ] Time complexity: O(n); Space complexity: O(h)
+
 ## Day 25 — 2026-11-24: Python Exception Handling + DSA BST Deletion
 
 | Exercise | Status | Details |
@@ -567,8 +599,8 @@
 
 | Folder | Status |
 |--------|--------|
-| `01-python-fundamentals` | In Progress (Day 25 created; learner practice pending) |
-| `02-data-structures-algorithms` | In Progress (Day 25 created; learner practice pending) |
+| `01-python-fundamentals` | In Progress (Day 26 created; learner practice pending) |
+| `02-data-structures-algorithms` | In Progress (Day 26 created; learner practice pending) |
 | `03-machine-learning` | In Progress |
 | `04-deep-learning` | Not Started |
 | `05-generative-ai` | Not Started |
