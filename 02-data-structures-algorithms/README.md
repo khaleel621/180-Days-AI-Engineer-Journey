@@ -203,6 +203,8 @@ Verified: all 11 tests in `stacks/test_day15_next_greater_element.py` pass.
 | Binary Search Trees: Deletion tests (Day 25) | `trees/test_day25_bst_deletion.py` | Tests for leaf, one child, two children, root, nonexistent value, empty tree, only node, inorder after deletion, BST validity | Passes |
 | Validate Binary Search Tree (Day 26) | `trees/day26-validate-binary-search-tree.py` | `is_valid_bst()` with min/max boundary recursion, `TreeNode` class, duplicate rule (left subtree), time complexity O(n), space complexity O(h). Examples: valid BST, invalid deep descendant, empty tree, single node, multi-level, duplicates on left/right. | Files created; tests pass |
 | Validate BST tests (Day 26) | `trees/test_day26_validate_bst.py` | Tests for valid BST, invalid deep descendant, empty tree, single node, left/right subtrees, invalid immediate children, duplicates | Passes |
+| Binary Tree Level Order Traversal (BFS, Day 27) | `trees/day27-level-order-traversal.py` | FIFO queue with `collections.deque`; returns values grouped by level and as a flat list; O(n) time, O(w) auxiliary queue space, and O(n) output; includes a queue trace. Learner practice pending. | Implemented; tests pass |
+| Level order traversal tests (Day 27) | `trees/test_day27_level_order_traversal.py` | Empty, single, two-level, multi-level, left-skewed, right-skewed, grouped and flattened output | Passes (6 test functions) |
 
 ## Files Not Present
 
@@ -264,6 +266,8 @@ python 02-data-structures-algorithms/trees/day25-bst-deletion.py
 python 02-data-structures-algorithms/trees/test_day25_bst_deletion.py
 python 02-data-structures-algorithms/trees/day26-validate-binary-search-tree.py
 python 02-data-structures-algorithms/trees/test_day26_validate_bst.py
+python 02-data-structures-algorithms/trees/day27-level-order-traversal.py
+python 02-data-structures-algorithms/trees/test_day27_level_order_traversal.py
 ```
 
 `day_02-even-odd.py` reads input from the keyboard; run it in an interactive terminal.

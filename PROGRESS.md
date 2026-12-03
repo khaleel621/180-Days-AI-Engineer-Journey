@@ -525,6 +525,31 @@
 - [x] Duplicate rule (documented): equal values go to the LEFT subtree
 - [x] Inorder traversal verifies sorted order
 
+## Day 27 — 2026-12-03: Python JSON Handling + DSA Binary Tree Level Order Traversal
+
+| Exercise | Status | Details |
+|----------|--------|---------|
+| Python: JSON Handling | Implemented; tests verified | `01-python-fundamentals/day27-json-handling.py`: JSON types, Python/JSON conversion, `dump`/`dumps` and `load`/`loads`, indentation, invalid JSON, and a student-record manager with unique-id duplicate prevention. Verified: `test_day27_json_handling.py` passes (6 test functions). Learner practice pending. |
+| DSA: Binary Tree Level Order Traversal (BFS) | Implemented; tests verified | `02-data-structures-algorithms/trees/day27-level-order-traversal.py`: FIFO `deque`, grouped and flattened level order output, queue trace, empty and single-node handling; O(n) time, O(w) auxiliary queue space plus O(n) returned output. Verified: `test_day27_level_order_traversal.py` passes (6 test functions). Learner practice pending. |
+
+### Concepts to Practice — Python Day 27
+- [ ] JSON values and their Python equivalents
+- [ ] Convert between Python values and JSON strings with `dumps()` / `loads()`
+- [ ] Read and write JSON files with `load()` / `dump()` and `indent`
+- [ ] Handle `JSONDecodeError`, missing files, and empty records
+- [ ] Add, search, update, and uniquely identify student records
+- [ ] Explain the difference between `dump()` / `dumps()` and `load()` / `loads()`
+
+### Concepts to Practice — DSA Day 27
+- [ ] Explain BFS, level order traversal, and how they differ from DFS
+- [ ] Explain FIFO queue behavior and why `deque` is used instead of `list.pop(0)`
+- [ ] Trace the queue while visiting each level left to right
+- [ ] Return grouped and flattened traversal output
+- [ ] Explain O(n) time and O(w) auxiliary space
+- [ ] Test empty, single-node, balanced, and skewed trees
+
+Learner practice for both Day 27 tracks remains pending. AI Engineer Journey Day 2 remains in progress pending your Iris metrics review; AI Journey Day 3 has not started.
+
 ## Day 26 — 2026-12-02: Python File Handling + DSA Validate Binary Search Tree
 
 | Exercise | Status | Details |

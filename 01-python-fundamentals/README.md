@@ -28,6 +28,7 @@ Algorithm-focused problems (for example Two Sum, array counting) belong in `../0
 | Day 24: Modules and Packages | `day24-modules-and-packages.py` (plus package `day24_shop/`) | Modules and packages: what a module/package is, `import`, `from ... import`, `... as`, `__init__.py`, module vs package, organizing a small project. `day24_shop/` package with `products.py`, `billing.py`, `receipt.py`; `billing.py` imports from `products.py`. Beginner-friendly comments, real-world shop example, expected outputs, exercises and common mistakes. |
 | Day 25: Exception Handling | `day25-exception-handling.py` | Exception handling: what exceptions are, syntax errors vs runtime exceptions, try/except/else/finally, multiple exception types, `raise`, common exceptions (ValueError, TypeError, ZeroDivisionError, IndexError, KeyError, FileNotFoundError), custom exceptions. Practical app: Customer Account Manager with KeyError, ValueError, custom InsufficientFundsError, ZeroDivisionError, IndexError, FileNotFoundError, finally block. |
 | Day 26: File Handling | `day26-file-handling.py` | File handling: what file handling is, why we need files, `open()` function, file modes (r/w/a/x), reading (read/readline/readlines), writing (write), appending, `with` statement, file paths, file exceptions (FileNotFoundError), text files, CSV module (`csv.writer`/`csv.reader`). Practical app: Student Records Manager with create, read, append, missing-file handling, and CSV read/write. |
+| Day 27: JSON Handling | `day27-json-handling.py` | JSON types and Python equivalents; `json.dumps()`/`loads()` and `dump()`/`load()`; indentation; `JSONDecodeError`; student-record create, read, search, update, and unique-id duplicate prevention. Demo data uses a temporary directory. Learner practice pending. |
 
 ## How to Run Each Exercise
 
@@ -44,6 +45,7 @@ python 01-python-fundamentals/day11-dictionaries-frequency.py
 python 01-python-fundamentals/day24-modules-and-packages.py
 python 01-python-fundamentals/day25-exception-handling.py
 python 01-python-fundamentals/day26-file-handling.py
+python 01-python-fundamentals/day27-json-handling.py
 ```
 
 `03-multiplication-table.py` prompts for an integer and prints its multiplication table from 1 to 10.
@@ -75,6 +77,7 @@ Tests live beside the exercises they cover and run directly with Python:
 | `test_day24_modules_and_packages.py` | `day24_shop` package: import styles, package structure, `calculate_total`, `apply_discount`, `format_receipt`, `get_product`, `list_products` | `python 01-python-fundamentals/test_day24_modules_and_packages.py` | Passes |
 | `test_day25_exception_handling.py` | `get_balance()`, `withdraw()`, `calculate_interest_rate()`, `get_account_by_index()`, `read_customer_file()`, `process_withdrawal()`, `safe_convert()`, `InsufficientFundsError` | `python 01-python-fundamentals/test_day25_exception_handling.py` | Passes |
 | `test_day26_file_handling.py` | `create_student_record()`, `add_student_record()`, `read_student_records()`, `create_student_csv()`, `read_student_csv()`, `file_exists()` | `python 01-python-fundamentals/test_day26_file_handling.py` | Passes |
+| `test_day27_json_handling.py` | JSON conversion, file read/write, student record operations, missing/invalid files, empty records | `python 01-python-fundamentals/test_day27_json_handling.py` | Passes (6 test functions) |
 
 ## Python Syntax Practice vs DSA Practice
 
@@ -110,3 +113,4 @@ These exercises are planned for future practice but have not been started yet.
 - Modules and Packages — implemented in Day 24 (`day24-modules-and-packages.py` with package `day24_shop/`); tests pass (17 tests). Learner practice is pending, so the day is not marked complete yet.
 - Exception Handling — implemented in Day 25 (`day25-exception-handling.py`); tests pass (16 tests). Learner practice is pending, so the day is not marked complete yet.
 - File Handling — implemented in Day 26 (`day26-file-handling.py`); tests pass (10 tests). Learner practice is pending, so the day is not marked complete yet.
+- JSON Handling — implemented in Day 27 (`day27-json-handling.py`); tests pass (6 test functions). Learner practice is pending, so the day is not marked complete yet.
